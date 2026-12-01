@@ -71,6 +71,7 @@ export default function(eleventyConfig) {
       "best-heated-socks-for-hunting",
     ];
   const artifactOrder = [
+      "best-socks-for-stocking-stuffers",
       "best-compression-socks-for-nurses",
       "best-socks-for-school",
       "best-basketball-socks",
@@ -172,6 +173,9 @@ export default function(eleventyConfig) {
   // their full dates ("23 November 2026"). Display-only: underlying post
   // dates are untouched.
   eleventyConfig.addFilter("displayDate", (date, slug) => {
+    if (slug === "best-socks-for-stocking-stuffers") {
+      return "1 December 2026";
+    }
     if (slug === "best-socks-for-christmas-gifts" || slug === "best-running-socks" || slug === "what-are-socks-why-do-we-wear-socks" || slug === "types-of-socks" || slug === "best-socks-for-sweaty-feet" || slug === "how-to-take-care-of-socks" || slug === "best-merino-wool-socks" || slug === "history-of-socks" || slug === "best-heated-socks" || slug === "how-socks-are-made" || slug === "what-are-compression-socks-used-for" || slug === "how-long-can-you-wear-compression-socks" || slug === "how-to-knit-a-sock" || slug === "sock-fabrics" || slug === "best-socks-for-men" || slug === "best-socks-for-women" || slug === "best-everyday-socks" || slug === "best-football-socks" || slug === "best-basketball-socks" || slug === "best-socks-for-school" || slug === "best-compression-socks-for-nurses") {
       return "23 November 2026";
     }
