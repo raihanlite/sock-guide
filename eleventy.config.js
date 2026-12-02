@@ -71,6 +71,7 @@ export default function(eleventyConfig) {
       "best-heated-socks-for-hunting",
     ];
   const artifactOrder = [
+      "best-socks-for-secret-santa",
       "best-socks-for-stocking-stuffers",
       "best-compression-socks-for-nurses",
       "best-socks-for-school",
@@ -173,6 +174,9 @@ export default function(eleventyConfig) {
   // their full dates ("23 November 2026"). Display-only: underlying post
   // dates are untouched.
   eleventyConfig.addFilter("displayDate", (date, slug) => {
+    if (slug === "best-socks-for-secret-santa") {
+      return "2 December 2026";
+    }
     if (slug === "best-socks-for-stocking-stuffers") {
       return "1 December 2026";
     }

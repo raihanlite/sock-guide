@@ -152,7 +152,7 @@ Keep the cheeky lane out of work gifts entirely — profanity, alcohol and adult
       </tbody>
     </table>
 
-Choosing socks for yourself as well as for gifts? [How to Choose the Right Socks](/how-to-choose-the-right-socks/) walks through height, cushion, fabric and fit step by step, and [What Are the Best Socks for Summer?](/best-socks-for-summer/) covers the lightweight end of the range for when the weather turns. Stuffing stockings instead? [Best Socks for Stocking Stuffers](/best-socks-for-stocking-stuffers/) picks six small pairs for the stocking.
+Choosing socks for yourself as well as for gifts? [How to Choose the Right Socks](/how-to-choose-the-right-socks/) walks through height, cushion, fabric and fit step by step, and [What Are the Best Socks for Summer?](/best-socks-for-summer/) covers the lightweight end of the range for when the weather turns. Stuffing stockings instead? [Best Socks for Stocking Stuffers](/best-socks-for-stocking-stuffers/) picks six small pairs for the stocking. Buying for an office exchange? [Best Socks for Secret Santa](/best-socks-for-secret-santa/) has six picks under $20.
 
 ## FAQ
 <details class="faq"><summary>Is socks a good gift for Christmas?</summary><div class="a">Yes, when the pair matches the person. A joke pair for a funny friend, a warm pair for someone who is always cold, a quality merino pair for someone outdoors. A plain, random pair says nothing, and that is the version people joke about.</div></details>
