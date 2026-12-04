@@ -88,6 +88,8 @@ Storage matters too. Fold pairs flat or roll them loosely — don't ball them, w
 
 A small hole does not always mean the end. If the hole is isolated and the fabric around it is still strong, darning is worth doing: a darning egg (or any smooth rounded object) stretched inside the sock, a needle and matching thread, woven across the hole until it is filled. The repair must lie flat and smooth — a thick knot under a pressure area will irritate the foot and can cause a blister where the hole never did.
 
+The full method, step by step, is in [How to Darn Socks](/how-to-darn-socks/).
+
 Don't repair when the surrounding fabric is thin, or when the yarn around the hole breaks easily under a gentle pull: one patched hole in a dying sock just moves the failure to the next weak spot. And if the same spot keeps wearing through, check the shoe as well as the sock — a rough seam, a damaged lining or a worn insole can act like sandpaper, and replacing the sock without fixing the shoe repeats the same hole.
 
 ## When to replace
